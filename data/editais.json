@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-11-21T17:06:17.170Z",
+  "atualizadoEm": "2026-11-22T17:37:16.300Z",
   "fontes": {
     "finep": {
       "ok": true,
       "quantidade": 24,
-      "atualizadoEm": "2026-11-21T17:06:17.170Z"
+      "atualizadoEm": "2026-11-22T17:37:16.300Z"
     },
     "cnpq": {
       "ok": false,
@@ -15,7 +15,7 @@
     "fapeg": {
       "ok": true,
       "quantidade": 1,
-      "atualizadoEm": "2026-11-21T17:06:17.170Z"
+      "atualizadoEm": "2026-11-22T17:37:16.300Z"
     },
     "capes": {
       "ok": false,
