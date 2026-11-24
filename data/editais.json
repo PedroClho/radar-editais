@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-11-23T21:54:02.035Z",
+  "atualizadoEm": "2026-11-24T20:29:52.663Z",
   "fontes": {
     "finep": {
       "ok": true,
-      "quantidade": 24,
-      "atualizadoEm": "2026-11-23T21:54:02.035Z"
+      "quantidade": 23,
+      "atualizadoEm": "2026-11-24T20:29:52.663Z"
     },
     "cnpq": {
       "ok": false,
@@ -15,7 +15,7 @@
     "fapeg": {
       "ok": true,
       "quantidade": 1,
-      "atualizadoEm": "2026-11-23T21:54:02.035Z"
+      "atualizadoEm": "2026-11-24T20:29:52.663Z"
     },
     "capes": {
       "ok": false,
@@ -268,26 +268,6 @@
       ]
     },
     {
-      "id": "finep-993d4cf93d47",
-      "fonte": "finep",
-      "titulo": "Finep Mais Inovação Brasil - Rodada 2 – Tecnologias Digitais",
-      "url": "https://www.finep.gov.br/e/chamada-publica/222684/755485",
-      "descricao": "Finep Mais Inovação Brasil - Rodada 2 – Tecnologias Digitais Esta Seleção Pública objetiva conceder recursos de subvenção econômica para o desenvolvimento de produtos ou processos inovadores que atendam as finalidades definidas neste regulamento e em seus anexos. Orçamento da chamada: R$ 300.000.000,00 Público-alvo: Empresas Em caso de dúvidas e orientações sobre a seleção pública: cp_mib_sbv_tecnologiasdigitais_2@finep.gov.br Para apresentar sua proposta através da Plataforma de Apoio e Financiamento, verifique abaixo os materiais de orientação para cadastro e preenchimento do formulário no…",
-      "inscricaoInicio": "2026-03-12T00:00:00.000Z",
-      "inscricaoFim": "2026-10-14T23:59:59.000-03:00",
-      "situacao": "encerrado",
-      "areas": [
-        "tecnologia"
-      ],
-      "ia": false,
-      "coletadoEm": "2026-07-20T16:37:11.752Z",
-      "publicoAlvo": [
-        "startups",
-        "cooperativas",
-        "empresas"
-      ]
-    },
-    {
       "id": "finep-bd6556d00950",
       "fonte": "finep",
       "titulo": "Programa de Cooperação para Inovação da Rede EUREKA – Chamada bilateral para projetos nas áreas de mineração sustentável, bioeconomia ou cidades sustentáveis – Fase Nacional no site da Finep.",
@@ -295,7 +275,7 @@
       "descricao": "Sustainable mining, bioeconomy or sustainable cities (EUREKA) SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação no Âmbito da Cooperação Internacional Programa de Cooperação para Inovação da Rede EUREKA – Chamada bilateral para projetos nas áreas de mineração sustentável, bioeconomia ou cidades sustentáveis – Fase Nacional no site da Finep. A Chamada Pública tem como objetivo promover pesquisa, desenvolvimento e inovação nas áreas de mineração sustentável, bioeconomia ou cidades sustentáveis nos consórcios que consistem em parcerias formadas por instituições brasileiras e suecas…",
       "inscricaoInicio": "2026-10-21T00:00:00.000Z",
       "inscricaoFim": "2026-11-23T23:59:59.000-03:00",
-      "situacao": "aberto",
+      "situacao": "encerrado",
       "areas": [
         "industria",
         "sustentabilidade"
