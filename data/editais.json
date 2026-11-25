@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-11-24T20:29:52.663Z",
+  "atualizadoEm": "2026-11-25T19:44:56.972Z",
   "fontes": {
     "finep": {
       "ok": true,
       "quantidade": 23,
-      "atualizadoEm": "2026-11-24T20:29:52.663Z"
+      "atualizadoEm": "2026-11-25T19:44:56.972Z"
     },
     "cnpq": {
       "ok": false,
@@ -13,9 +13,10 @@
       "erro": "fetch failed"
     },
     "fapeg": {
-      "ok": true,
+      "ok": false,
       "quantidade": 1,
-      "atualizadoEm": "2026-11-24T20:29:52.663Z"
+      "atualizadoEm": "2026-11-24T20:29:52.663Z",
+      "erro": "conteúdo inesperado (página de manutenção?) em https://goias.gov.br/fapeg/editais/inscricoes-abertas/"
     },
     "capes": {
       "ok": false,
@@ -415,6 +416,7 @@
       "fonte": "fapeg",
       "titulo": "Chamada Pública Fapeg/SECTI nº 19/2026 — Seleção de Bolsistas para Atuação em Ambientes de Inovação do Estado de Goiás - Apoio a Hubs de Inovação",
       "url": "https://goias.gov.br/fapeg/chamada-publica-fapeg-secti-no-19-2026-selecao-de-bolsistas-para-atuacao-em-ambientes-de-inovacao-do-estado-de-goias-apoio-a-hubs-de-inovacao/",
+      "inscricaoFim": "2026-12-28T23:59:59.000-03:00",
       "situacao": "aberto",
       "areas": [
         "agro",
@@ -423,8 +425,7 @@
         "industria"
       ],
       "ia": false,
-      "coletadoEm": "2026-11-13T17:30:05.285Z",
-      "inscricaoFim": "2026-12-28T23:59:59.000-03:00"
+      "coletadoEm": "2026-11-13T17:30:05.285Z"
     },
     {
       "id": "cnpq-456389f075c0",
