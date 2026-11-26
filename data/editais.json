@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-11-25T19:44:56.972Z",
+  "atualizadoEm": "2026-11-26T19:25:23.147Z",
   "fontes": {
     "finep": {
       "ok": true,
-      "quantidade": 23,
-      "atualizadoEm": "2026-11-25T19:44:56.972Z"
+      "quantidade": 24,
+      "atualizadoEm": "2026-11-26T19:25:23.147Z"
     },
     "cnpq": {
       "ok": false,
@@ -13,10 +13,9 @@
       "erro": "fetch failed"
     },
     "fapeg": {
-      "ok": false,
+      "ok": true,
       "quantidade": 1,
-      "atualizadoEm": "2026-11-24T20:29:52.663Z",
-      "erro": "conteúdo inesperado (página de manutenção?) em https://goias.gov.br/fapeg/editais/inscricoes-abertas/"
+      "atualizadoEm": "2026-11-26T19:25:23.147Z"
     },
     "capes": {
       "ok": false,
@@ -292,7 +291,7 @@
       "descricao": "Esta Seleção Pública objetiva conceder recursos de subvenção econômica para o desenvolvimento de produtos ou processos inovadores que atendam as finalidades definidas neste regulamento e em seus anexos. Orçamento da chamada: R$ 100.000.000,00 Público-alvo: Empresas Em caso de dúvidas e orientações sobre a seleção pública: cp_mib_sbv_semicondutores_2@finep.gov.br Para apresentar sua proposta através da Plataforma de Apoio e Financiamento, verifique abaixo os materiais de orientação para cadastro e preenchimento do formulário no sistema: Manuais Manual do Cliente - Cadastro Manual do Cliente -…",
       "inscricaoInicio": "2026-03-12T00:00:00.000Z",
       "inscricaoFim": "2026-11-25T23:59:59.000-03:00",
-      "situacao": "aberto",
+      "situacao": "encerrado",
       "areas": [
         "tecnologia"
       ],
@@ -416,7 +415,6 @@
       "fonte": "fapeg",
       "titulo": "Chamada Pública Fapeg/SECTI nº 19/2026 — Seleção de Bolsistas para Atuação em Ambientes de Inovação do Estado de Goiás - Apoio a Hubs de Inovação",
       "url": "https://goias.gov.br/fapeg/chamada-publica-fapeg-secti-no-19-2026-selecao-de-bolsistas-para-atuacao-em-ambientes-de-inovacao-do-estado-de-goias-apoio-a-hubs-de-inovacao/",
-      "inscricaoFim": "2026-12-28T23:59:59.000-03:00",
       "situacao": "aberto",
       "areas": [
         "agro",
@@ -425,7 +423,8 @@
         "industria"
       ],
       "ia": false,
-      "coletadoEm": "2026-11-13T17:30:05.285Z"
+      "coletadoEm": "2026-11-13T17:30:05.285Z",
+      "inscricaoFim": "2026-12-28T23:59:59.000-03:00"
     },
     {
       "id": "cnpq-456389f075c0",
@@ -523,6 +522,25 @@
       ],
       "ia": false,
       "coletadoEm": "2026-09-04T13:59:41.935Z"
+    },
+    {
+      "id": "finep-af77d7920cbc",
+      "fonte": "finep",
+      "titulo": "Pesquisa Não Clínica e Clínica Estratégica para o SUS",
+      "url": "https://www.finep.gov.br/e/chamada-publica/222684/1171625",
+      "descricao": "SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT – Pesquisa Não Clínica e Clínica Estratégica para o SUS – fortalecimento da capacidade nacional e desenvolvimento de tecnologias inovadoras de interesse estratégico para o SUS Esta Seleção Pública objetiva conceder recursos não-reembolsáveis para apoiar projetos voltados ao fortalecimento da capacidade nacional de pesquisa não clínica e clínica necessárias ao desenvolvimento de tecnologias inovadoras em saúde de interesse estratégico para o Sistema Único de Saúde (SUS), por meio do fortalecimento de plataformas tecnológicas, da ampliação e qualificação da…",
+      "inscricaoInicio": "2026-11-25T00:00:00.000Z",
+      "inscricaoFim": "2027-04-03T23:59:59.000-03:00",
+      "situacao": "aberto",
+      "areas": [
+        "saude",
+        "industria"
+      ],
+      "ia": true,
+      "coletadoEm": "2026-11-26T19:25:24.112Z",
+      "publicoAlvo": [
+        "ICTs"
+      ]
     },
     {
       "id": "finep-f9c8094eefd6",
