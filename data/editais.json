@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-11-26T19:25:23.147Z",
+  "atualizadoEm": "2026-11-27T19:20:45.013Z",
   "fontes": {
     "finep": {
       "ok": true,
       "quantidade": 24,
-      "atualizadoEm": "2026-11-26T19:25:23.147Z"
+      "atualizadoEm": "2026-11-27T19:20:45.013Z"
     },
     "cnpq": {
       "ok": false,
@@ -15,7 +15,7 @@
     "fapeg": {
       "ok": true,
       "quantidade": 1,
-      "atualizadoEm": "2026-11-26T19:25:23.147Z"
+      "atualizadoEm": "2026-11-27T19:20:45.013Z"
     },
     "capes": {
       "ok": false,
@@ -494,6 +494,25 @@
       "coletadoEm": "2026-11-19T18:51:47.151Z"
     },
     {
+      "id": "finep-af77d7920cbc",
+      "fonte": "finep",
+      "titulo": "Pesquisa Não Clínica e Clínica Estratégica para o SUS",
+      "url": "https://www.finep.gov.br/e/chamada-publica/222684/1171625",
+      "descricao": "SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT – Pesquisa Não Clínica e Clínica Estratégica para o SUS – fortalecimento da capacidade nacional e desenvolvimento de tecnologias inovadoras de interesse estratégico para o SUS Esta Seleção Pública objetiva conceder recursos não-reembolsáveis para apoiar projetos voltados ao fortalecimento da capacidade nacional de pesquisa não clínica e clínica necessárias ao desenvolvimento de tecnologias inovadoras em saúde de interesse estratégico para o Sistema Único de Saúde (SUS), por meio do fortalecimento de plataformas tecnológicas, da ampliação e qualificação da…",
+      "inscricaoInicio": "2026-11-25T00:00:00.000Z",
+      "inscricaoFim": "2027-03-04T23:59:59.000-03:00",
+      "situacao": "aberto",
+      "areas": [
+        "saude",
+        "industria"
+      ],
+      "ia": true,
+      "coletadoEm": "2026-11-26T19:25:24.112Z",
+      "publicoAlvo": [
+        "ICTs"
+      ]
+    },
+    {
       "id": "cnpq-91bb0d887c8d",
       "fonte": "cnpq",
       "titulo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 - Cooperação Brasil-Suécia",
@@ -522,25 +541,6 @@
       ],
       "ia": false,
       "coletadoEm": "2026-09-04T13:59:41.935Z"
-    },
-    {
-      "id": "finep-af77d7920cbc",
-      "fonte": "finep",
-      "titulo": "Pesquisa Não Clínica e Clínica Estratégica para o SUS",
-      "url": "https://www.finep.gov.br/e/chamada-publica/222684/1171625",
-      "descricao": "SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT – Pesquisa Não Clínica e Clínica Estratégica para o SUS – fortalecimento da capacidade nacional e desenvolvimento de tecnologias inovadoras de interesse estratégico para o SUS Esta Seleção Pública objetiva conceder recursos não-reembolsáveis para apoiar projetos voltados ao fortalecimento da capacidade nacional de pesquisa não clínica e clínica necessárias ao desenvolvimento de tecnologias inovadoras em saúde de interesse estratégico para o Sistema Único de Saúde (SUS), por meio do fortalecimento de plataformas tecnológicas, da ampliação e qualificação da…",
-      "inscricaoInicio": "2026-11-25T00:00:00.000Z",
-      "inscricaoFim": "2027-04-03T23:59:59.000-03:00",
-      "situacao": "aberto",
-      "areas": [
-        "saude",
-        "industria"
-      ],
-      "ia": true,
-      "coletadoEm": "2026-11-26T19:25:24.112Z",
-      "publicoAlvo": [
-        "ICTs"
-      ]
     },
     {
       "id": "finep-f9c8094eefd6",
