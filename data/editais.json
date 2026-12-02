@@ -1,27 +1,25 @@
 {
-  "atualizadoEm": "2026-11-30T23:06:37.613Z",
+  "atualizadoEm": "2026-12-02T07:33:06.507Z",
   "fontes": {
     "finep": {
       "ok": true,
       "quantidade": 24,
-      "atualizadoEm": "2026-11-30T23:06:37.613Z"
+      "atualizadoEm": "2026-12-02T07:33:06.507Z"
     },
     "cnpq": {
-      "ok": false,
-      "quantidade": 8,
-      "atualizadoEm": "2026-11-20T18:18:09.710Z",
-      "erro": "fetch failed"
+      "ok": true,
+      "quantidade": 9,
+      "atualizadoEm": "2026-12-02T07:33:06.507Z"
     },
     "fapeg": {
       "ok": true,
       "quantidade": 1,
-      "atualizadoEm": "2026-11-30T23:06:37.613Z"
+      "atualizadoEm": "2026-12-02T07:33:06.507Z"
     },
     "capes": {
-      "ok": false,
-      "quantidade": 4,
-      "atualizadoEm": "2026-11-20T18:18:09.710Z",
-      "erro": "fetch failed"
+      "ok": true,
+      "quantidade": 2,
+      "atualizadoEm": "2026-12-02T07:33:06.507Z"
     }
   },
   "editais": [
@@ -311,7 +309,7 @@
       "descricao": "Esta Seleção Pública tem por objetivo conceder recursos de subvenção econômica para atividades de pesquisa, desenvolvimento tecnológico e inovação (PD&I) em projetos inovadores, com risco tecnológico associado, executados por empresas, obrigatoriamente com a parceria de Instituições Científicas, Tecnológicas e de Inovação (ICTs). A iniciativa busca promover o adensamento das cadeias de transformação mineral, com foco em minerais críticos e estratégicos, contribuindo para uma descarbonização e uma transição energética seguras e sustentáveis, no âmbito das seguintes linhas temáticas definidas…",
       "inscricaoInicio": "2026-02-06T00:00:00.000Z",
       "inscricaoFim": "2026-11-30T23:59:59.000-03:00",
-      "situacao": "aberto",
+      "situacao": "encerrado",
       "areas": [
         "tecnologia",
         "energia",
@@ -333,7 +331,7 @@
       "descricao": "SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT - Subvenção Econômica à Inovação - PRÓ-AMAZÔNIA EMPREENDE SELEÇÃO PÚBLICA DE SUBVENÇÃO DESCENTRALIZADA DE PROPOSTAS DE AGÊNCIAS DE FOMENTO QUE ATUARÃO NA CONCESSÃO DE RECURSOS DE SUBVENÇÃO ECONÔMICA PARA EMPRESAS BRASILEIRAS COM SEDE OU FILIAL NOS MUNICÍPIOS DA AMAZÔNIA LEGAL E COM FATURAMENTO ANUAL DE ATÉ R$ 16 MILHÕES DE REAIS O Ministério da Ciência, Tecnologia e Inovação (MCTI) e a Financiadora de Estudos e Projetos (Finep) tornam público o presente chamamento público, cujo objetivo é selecionar propostas de Agências de fomento, individualmente ou em…",
       "inscricaoInicio": "2026-06-18T00:00:00.000Z",
       "inscricaoFim": "2026-12-01T23:59:59.000-03:00",
-      "situacao": "aberto",
+      "situacao": "encerrado",
       "areas": [
         "geral"
       ],
@@ -346,7 +344,6 @@
       "fonte": "cnpq",
       "titulo": "Chamada CNPq Nº 34/2026 - Auxílio à Promoção de Eventos Científicos, Tecnológicos e/ou de Inovação - ARC",
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
-      "descricao": "O CNPq torna pública a Chamada CNPq nº 34/2026, que tem por objeto apoiar a realização no Brasil de eventos de grande porte, de abrangência mundial, internacional ou nacional, relacionados a ciência, tecnologia e inovação, tais como encontros, congressos e outros similares que visem contribuir significativamente para o desenvolvimento científico e tecnológico e a inovação do País.",
       "inscricaoInicio": "2026-10-14T00:00:00.000-03:00",
       "inscricaoFim": "2026-12-04T23:59:59.000-03:00",
       "situacao": "aberto",
@@ -354,7 +351,8 @@
         "geral"
       ],
       "ia": false,
-      "coletadoEm": "2026-10-14T14:52:29.220Z"
+      "coletadoEm": "2026-10-14T14:52:29.220Z",
+      "descricao": "O CNPq torna pública a Chamada CNPq nº 34/2026, que tem por objeto apoiar a realização no Brasil de eventos de grande porte, de abrangência mundial, internacional ou nacional, relacionados a ciência, tecnologia e inovação, tais como encontros, congressos e outros similares que visem contribuir significativamente para o desenvolvimento científico e tecnológico e a inovação do País."
     },
     {
       "id": "finep-01a595645b7f",
@@ -383,7 +381,6 @@
       "fonte": "cnpq",
       "titulo": "Chamada Pública CNPq/Petrobras N° 31/2026 - Projeto InspirAÇÃO",
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
-      "descricao": "O Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), em parceria institucional com o Centro de Pesquisas, Desenvolvimento e Inovação Leopoldo Américo Miguez de Mello (Cenpes) e com financiamento da Petrobras, convida Instituição Científica, Tecnológica e de Inovação (ICT) e/ou Instituição de Ensino Superior (IES) a apresentarem propostas para a implementação do Projeto InspirAÇÃO com o objetivo de ampliar a participação de jovens mulheres negras em setores estratégicos da indústria de energia para o desenvolvimento econômico.",
       "inscricaoInicio": "2026-10-26T00:00:00.000-03:00",
       "inscricaoFim": "2026-12-08T23:59:59.000-03:00",
       "situacao": "aberto",
@@ -393,14 +390,14 @@
         "industria"
       ],
       "ia": false,
-      "coletadoEm": "2026-10-26T16:28:37.207Z"
+      "coletadoEm": "2026-10-26T16:28:37.207Z",
+      "descricao": "O Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), em parceria institucional com o Centro de Pesquisas, Desenvolvimento e Inovação Leopoldo Américo Miguez de Mello (Cenpes) e com financiamento da Petrobras, convida Instituição Científica, Tecnológica e de Inovação (ICT) e/ou Instituição de Ensino Superior (IES) a apresentarem propostas para a implementação do Projeto InspirAÇÃO com o objetivo de ampliar a participação de jovens mulheres negras em setores estratégicos da indústria de energia para o desenvolvimento econômico."
     },
     {
       "id": "cnpq-7d5094d445fa",
       "fonte": "cnpq",
       "titulo": "Chamada Pública CNPq/CAPES Nº 30/2026 – Programa de Mestrado e Doutorado Acadêmico para Inovação – MAI/DAI",
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
-      "descricao": "A edição de 2026 do Programa de Mestrado e Doutorado para Inovação (MAI/DAI), que estimula a realização de pesquisas de mestrado e doutorado em universidades em parceria com empresas, recebe propostas até o dia 11 de dezembro. A chamada é realizada pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) e conta com a parceria da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES).",
       "inscricaoInicio": "2026-08-19T00:00:00.000-03:00",
       "inscricaoFim": "2026-12-11T23:59:59.000-03:00",
       "situacao": "aberto",
@@ -408,7 +405,8 @@
         "educacao"
       ],
       "ia": false,
-      "coletadoEm": "2026-08-20T10:26:58.183Z"
+      "coletadoEm": "2026-08-20T10:26:58.183Z",
+      "descricao": "A edição de 2026 do Programa de Mestrado e Doutorado para Inovação (MAI/DAI), que estimula a realização de pesquisas de mestrado e doutorado em universidades em parceria com empresas, recebe propostas até o dia 11 de dezembro. A chamada é realizada pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) e conta com a parceria da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)."
     },
     {
       "id": "fapeg-0b49483c421a",
@@ -431,7 +429,6 @@
       "fonte": "cnpq",
       "titulo": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq",
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
-      "descricao": "O CNPq torna pública a Chamada CNPq nº 33/2026, que tem por objeto conceder bolsas nas seguintes modalidades: Produtividade em Desenvolvimento Tecnológico e Extensão Inovadora (DT), Produtividade em Pesquisa (PQ) e Produtividade em Pesquisa Sênior (PQSr). São objetivos desta chamada:a) valorizar pesquisadores que possuam produção científica, tecnológica e de inovação de destaque em suas respectivas áreas do conhecimento;b) incentivar o aumento da produção científica, tecnológica e de inovação de qualidade;c) selecionar projetos de pesquisa que sejam propostos considerando o rigor e o método…",
       "inscricaoInicio": "2026-10-07T00:00:00.000-03:00",
       "inscricaoFim": "2027-01-07T23:59:59.000-03:00",
       "situacao": "aberto",
@@ -439,7 +436,8 @@
         "geral"
       ],
       "ia": false,
-      "coletadoEm": "2026-10-07T17:14:11.906Z"
+      "coletadoEm": "2026-10-07T17:14:11.906Z",
+      "descricao": "O CNPq torna pública a Chamada CNPq nº 33/2026, que tem por objeto conceder bolsas nas seguintes modalidades: Produtividade em Desenvolvimento Tecnológico e Extensão Inovadora (DT), Produtividade em Pesquisa (PQ) e Produtividade em Pesquisa Sênior (PQSr). São objetivos desta chamada:a) valorizar pesquisadores que possuam produção científica, tecnológica e de inovação de destaque em suas respectivas áreas do conhecimento;b) incentivar o aumento da produção científica, tecnológica e de inovação de qualidade;c) selecionar projetos de pesquisa que sejam propostos considerando o rigor e o método…"
     },
     {
       "id": "finep-ac072a2d71b3",
@@ -468,7 +466,6 @@
       "fonte": "cnpq",
       "titulo": "Chamada Pública CNPq/MCTI N° 36/2026 - Apoio a cursos de curta duração em biodiversidade, no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica (CFBBA)",
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
-      "descricao": "A presente Chamada Pública tem por objetivo apoiar a realização de cursos de curta duração na área de biodiversidade, a serem promovidos no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica (CFBBA). A iniciativa visa fortalecer as capacidades científica e tecnológica do Brasil e da França, por meio do intercâmbio e da transferência de conhecimentos, do desenvolvimento de projetos conjuntos de pesquisa e da formação e capacitação de recursos humanos em temas de interesse comum aos dois países, considerando suas dimensões ambiental, econômica e social.",
       "inscricaoInicio": "2026-11-03T00:00:00.000-03:00",
       "inscricaoFim": "2027-02-12T23:59:59.000-03:00",
       "situacao": "aberto",
@@ -476,14 +473,14 @@
         "sustentabilidade"
       ],
       "ia": false,
-      "coletadoEm": "2026-11-04T17:45:01.940Z"
+      "coletadoEm": "2026-11-04T17:45:01.940Z",
+      "descricao": "A presente Chamada Pública tem por objetivo apoiar a realização de cursos de curta duração na área de biodiversidade, a serem promovidos no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica (CFBBA). A iniciativa visa fortalecer as capacidades científica e tecnológica do Brasil e da França, por meio do intercâmbio e da transferência de conhecimentos, do desenvolvimento de projetos conjuntos de pesquisa e da formação e capacitação de recursos humanos em temas de interesse comum aos dois países, considerando suas dimensões ambiental, econômica e social."
     },
     {
       "id": "cnpq-1d5c73fed387",
       "fonte": "cnpq",
       "titulo": "Chamada CNPq/MIR Nº 23/2026  - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras",
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
-      "descricao": "O CNPq torna pública a Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras, que tem por objeto fomentar a produção científica a respeito dos processos de formação e reprodução das desigualdades étnico-raciais e de suas implicações para a ciência, a educação e a sociedade brasileiras.",
       "inscricaoInicio": "2026-11-19T00:00:00.000-03:00",
       "inscricaoFim": "2027-03-01T23:59:59.000-03:00",
       "situacao": "aberto",
@@ -491,7 +488,23 @@
         "educacao"
       ],
       "ia": false,
-      "coletadoEm": "2026-11-19T18:51:47.151Z"
+      "coletadoEm": "2026-11-19T18:51:47.151Z",
+      "descricao": "O CNPq torna pública a Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras, que tem por objeto fomentar a produção científica a respeito dos processos de formação e reprodução das desigualdades étnico-raciais e de suas implicações para a ciência, a educação e a sociedade brasileiras."
+    },
+    {
+      "id": "cnpq-e69f00c4f2e7",
+      "fonte": "cnpq",
+      "titulo": "CHAMADA CNPq  N° 38/2026 - CIÊNCIA, TECNOLOGIA E INOVAÇÃO PARA ENFRENTAMENTO AO FEMINICÍDIO E ÀS VIOLÊNCIAS DE GÊNERO CONTRA AS MULHERES NO BRASIL",
+      "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
+      "inscricaoInicio": "2026-11-26T00:00:00.000-03:00",
+      "inscricaoFim": "2027-03-02T23:59:59.000-03:00",
+      "situacao": "aberto",
+      "areas": [
+        "geral"
+      ],
+      "ia": false,
+      "coletadoEm": "2026-12-02T07:33:07.321Z",
+      "descricao": "O Conselho Nacional de Desenvolvimento Cienơfico e Tecnológico (CNPq) torna pública a presente Chamada, que tem o objetivo de apoiar projetos de pesquisa que visem contribuir para o desenvolvimento cienơfico e tecnológico e para a inovação no País nas temáticas relacionadas à proteção, à prevenção e ao enfrentamento ao feminicídio e às violências de gênero contra as mulheres em toda a sua diversidade."
     },
     {
       "id": "finep-af77d7920cbc",
@@ -517,7 +530,6 @@
       "fonte": "cnpq",
       "titulo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 - Cooperação Brasil-Suécia",
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
-      "descricao": "A presente chamada objetiva selecionar candidatos para desenvolver parte de suas pesquisas doutorais ou projeto de pós-doutorado na Suécia em áreas definidas consensualmente entre o CNPq, o CISB e a SAAB AB.",
       "inscricaoInicio": "2026-11-11T00:00:00.000-03:00",
       "inscricaoFim": "2027-03-12T23:59:59.000-03:00",
       "situacao": "aberto",
@@ -525,14 +537,14 @@
         "educacao"
       ],
       "ia": false,
-      "coletadoEm": "2026-11-11T17:42:08.837Z"
+      "coletadoEm": "2026-11-11T17:42:08.837Z",
+      "descricao": "A presente chamada objetiva selecionar candidatos para desenvolver parte de suas pesquisas doutorais ou projeto de pós-doutorado na Suécia em áreas definidas consensualmente entre o CNPq, o CISB e a SAAB AB."
     },
     {
       "id": "cnpq-4736ed7da0ed",
       "fonte": "cnpq",
       "titulo": "Chamada Pública MCTI/CNPq/ANR N° 32/2026",
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
-      "descricao": "Chamada Pública entre o Conselho Nacional de Desenvolvimento Científico e Tecnológico - CNPq e a Agência Nacional de Pesquisa - ANR, tendo por objetivo selecionar projetos de pesquisa conjuntos entre grupos brasileiros e franceses, que visem contribuir para o desenvolvimento científico, tecnológico e a inovação do país.",
       "inscricaoInicio": "2026-09-03T00:00:00.000-03:00",
       "inscricaoFim": "2027-03-31T23:59:59.000-03:00",
       "situacao": "aberto",
@@ -540,7 +552,8 @@
         "geral"
       ],
       "ia": false,
-      "coletadoEm": "2026-09-04T13:59:41.935Z"
+      "coletadoEm": "2026-09-04T13:59:41.935Z",
+      "descricao": "Chamada Pública entre o Conselho Nacional de Desenvolvimento Científico e Tecnológico - CNPq e a Agência Nacional de Pesquisa - ANR, tendo por objetivo selecionar projetos de pesquisa conjuntos entre grupos brasileiros e franceses, que visem contribuir para o desenvolvimento científico, tecnológico e a inovação do país."
     },
     {
       "id": "finep-f9c8094eefd6",
@@ -575,40 +588,16 @@
       "coletadoEm": "2026-07-20T16:37:11.986Z"
     },
     {
-      "id": "capes-e5bb00e2cec3",
+      "id": "capes-15e6f9332cf9",
       "fonte": "capes",
-      "titulo": "Estudo de Ingressantes das Licenciaturas - Edital CAPES/INEP nº 26/2026",
-      "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2904194_sei_2903303_edital_conjunto_26_2026.pdf/@@display-file/file",
+      "titulo": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026 - Alteração",
+      "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
       "situacao": "indefinido",
       "areas": [
         "geral"
       ],
       "ia": false,
-      "coletadoEm": "2026-09-29T16:19:43.701Z"
-    },
-    {
-      "id": "capes-2ce940e7b81f",
-      "fonte": "capes",
-      "titulo": "Estudo de Ingressantes das Licenciaturas - Edital CAPES/INEP nº 26/2026 - Alteração",
-      "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2906989_sei_2906818_edital_conjunto_n__26_2026___alteracao.pdf/@@display-file/file",
-      "situacao": "indefinido",
-      "areas": [
-        "geral"
-      ],
-      "ia": false,
-      "coletadoEm": "2026-10-05T19:02:55.259Z"
-    },
-    {
-      "id": "capes-41c386b9249d",
-      "fonte": "capes",
-      "titulo": "Estudo de Ingressantes das Licenciaturas - Edital CAPES/INEP nº 26/2026 - Alteração",
-      "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2914199_sei_2913074_edital_conjunto_capes_inep_n__26_2026___alteracao.pdf/@@display-file/file",
-      "situacao": "indefinido",
-      "areas": [
-        "geral"
-      ],
-      "ia": false,
-      "coletadoEm": "2026-10-19T16:46:55.728Z"
+      "coletadoEm": "2026-12-02T07:33:07.998Z"
     },
     {
       "id": "finep-2f437fa6bca1",
