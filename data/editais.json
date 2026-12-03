@@ -1,25 +1,25 @@
 {
-  "atualizadoEm": "2026-12-02T07:33:06.507Z",
+  "atualizadoEm": "2026-12-03T12:16:54.827Z",
   "fontes": {
     "finep": {
       "ok": true,
       "quantidade": 24,
-      "atualizadoEm": "2026-12-02T07:33:06.507Z"
+      "atualizadoEm": "2026-12-03T12:16:54.827Z"
     },
     "cnpq": {
       "ok": true,
-      "quantidade": 9,
-      "atualizadoEm": "2026-12-02T07:33:06.507Z"
+      "quantidade": 10,
+      "atualizadoEm": "2026-12-03T12:16:54.827Z"
     },
     "fapeg": {
       "ok": true,
       "quantidade": 1,
-      "atualizadoEm": "2026-12-02T07:33:06.507Z"
+      "atualizadoEm": "2026-12-03T12:16:54.827Z"
     },
     "capes": {
       "ok": true,
       "quantidade": 2,
-      "atualizadoEm": "2026-12-02T07:33:06.507Z"
+      "atualizadoEm": "2026-12-03T12:16:54.827Z"
     }
   },
   "editais": [
@@ -379,7 +379,7 @@
     {
       "id": "cnpq-5987e18b2237",
       "fonte": "cnpq",
-      "titulo": "Chamada Pública CNPq/Petrobras N° 31/2026 - Projeto InspirAÇÃO",
+      "titulo": "Chamada Pública CNPq/Petrobras nº 31/2026 - Projeto InspirAÇÃO",
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
       "inscricaoInicio": "2026-10-26T00:00:00.000-03:00",
       "inscricaoFim": "2026-12-08T23:59:59.000-03:00",
@@ -460,6 +460,21 @@
       "publicoAlvo": [
         "ICTs"
       ]
+    },
+    {
+      "id": "cnpq-c0f703f83a6c",
+      "fonte": "cnpq",
+      "titulo": "Chamada Pública CNPq/Embrapii nº 39/2026 - Programa de Mestrado e Doutorado para Inovação (MAI/DAI) CNPq/Embrapii",
+      "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+      "inscricaoInicio": "2026-12-02T00:00:00.000-03:00",
+      "inscricaoFim": "2027-02-12T23:59:59.000-03:00",
+      "situacao": "aberto",
+      "areas": [
+        "educacao"
+      ],
+      "ia": false,
+      "coletadoEm": "2026-12-03T12:16:55.864Z",
+      "descricao": "A Chamada objetiva fortalecer a formação de recursos humanos qualificados e fomentar a pesquisa aplicada, o desenvolvimento tecnológico e a inovação em parceria com o setor empresarial."
     },
     {
       "id": "cnpq-facbbc020b1e",
