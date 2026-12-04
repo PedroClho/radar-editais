@@ -1,25 +1,25 @@
 {
-  "atualizadoEm": "2026-12-03T12:16:54.827Z",
+  "atualizadoEm": "2026-12-04T18:43:09.852Z",
   "fontes": {
     "finep": {
       "ok": true,
       "quantidade": 24,
-      "atualizadoEm": "2026-12-03T12:16:54.827Z"
+      "atualizadoEm": "2026-12-04T18:43:09.852Z"
     },
     "cnpq": {
       "ok": true,
-      "quantidade": 10,
-      "atualizadoEm": "2026-12-03T12:16:54.827Z"
+      "quantidade": 11,
+      "atualizadoEm": "2026-12-04T18:43:09.852Z"
     },
     "fapeg": {
       "ok": true,
       "quantidade": 1,
-      "atualizadoEm": "2026-12-03T12:16:54.827Z"
+      "atualizadoEm": "2026-12-04T18:43:09.852Z"
     },
     "capes": {
       "ok": true,
       "quantidade": 2,
-      "atualizadoEm": "2026-12-03T12:16:54.827Z"
+      "atualizadoEm": "2026-12-04T18:43:09.852Z"
     }
   },
   "editais": [
@@ -460,6 +460,21 @@
       "publicoAlvo": [
         "ICTs"
       ]
+    },
+    {
+      "id": "cnpq-ed0402319954",
+      "fonte": "cnpq",
+      "titulo": "Chamada CNPq/MCTI/FNDCT - CT-HIDRO Nº 27/2026 – Vulnerabilidades em Eventos Climáticos Extremos",
+      "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+      "inscricaoInicio": "2026-12-04T00:00:00.000-03:00",
+      "inscricaoFim": "2027-02-01T23:59:59.000-03:00",
+      "situacao": "aberto",
+      "areas": [
+        "sustentabilidade"
+      ],
+      "ia": false,
+      "coletadoEm": "2026-12-04T18:43:10.767Z",
+      "descricao": "O CNPq torna pública a Chamada CNPq nº 27/2026, que tem por objeto apoiar projetos de Pesquisa, Desenvolvimento e Inovação (PD&I) voltados à identificação, caracterização e dimensionamento de vulnerabilidades locais que ampliam os riscos associados a eventos extremos de tempo e clima, e que visem o desenvolvimento de soluções tecnológicas que aumentem a capacidade de redução de tais vulnerabilidades em infraestruturas críticas, sistemas produtivos, ecossistemas e comunidades face a desastres climáticos, promovendo a integração entre a ciência e as políticas públicas municipais. A iniciativa…"
     },
     {
       "id": "cnpq-c0f703f83a6c",
