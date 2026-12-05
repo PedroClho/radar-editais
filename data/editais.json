@@ -1,25 +1,25 @@
 {
-  "atualizadoEm": "2026-12-04T18:43:09.852Z",
+  "atualizadoEm": "2026-12-05T18:37:28.312Z",
   "fontes": {
     "finep": {
       "ok": true,
       "quantidade": 24,
-      "atualizadoEm": "2026-12-04T18:43:09.852Z"
+      "atualizadoEm": "2026-12-05T18:37:28.312Z"
     },
     "cnpq": {
       "ok": true,
       "quantidade": 11,
-      "atualizadoEm": "2026-12-04T18:43:09.852Z"
+      "atualizadoEm": "2026-12-05T18:37:28.312Z"
     },
     "fapeg": {
       "ok": true,
       "quantidade": 1,
-      "atualizadoEm": "2026-12-04T18:43:09.852Z"
+      "atualizadoEm": "2026-12-05T18:37:28.312Z"
     },
     "capes": {
       "ok": true,
       "quantidade": 2,
-      "atualizadoEm": "2026-12-04T18:43:09.852Z"
+      "atualizadoEm": "2026-12-05T18:37:28.312Z"
     }
   },
   "editais": [
@@ -346,7 +346,7 @@
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
       "inscricaoInicio": "2026-10-14T00:00:00.000-03:00",
       "inscricaoFim": "2026-12-04T23:59:59.000-03:00",
-      "situacao": "aberto",
+      "situacao": "encerrado",
       "areas": [
         "geral"
       ],
