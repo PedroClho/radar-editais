@@ -1,25 +1,25 @@
 {
-  "atualizadoEm": "2026-12-11T03:02:07.658Z",
+  "atualizadoEm": "2026-12-12T03:01:20.313Z",
   "fontes": {
     "finep": {
       "ok": true,
       "quantidade": 24,
-      "atualizadoEm": "2026-12-11T03:02:07.658Z"
+      "atualizadoEm": "2026-12-12T03:01:20.313Z"
     },
     "cnpq": {
       "ok": true,
       "quantidade": 11,
-      "atualizadoEm": "2026-12-11T03:02:07.658Z"
+      "atualizadoEm": "2026-12-12T03:01:20.313Z"
     },
     "fapeg": {
       "ok": true,
       "quantidade": 1,
-      "atualizadoEm": "2026-12-11T03:02:07.658Z"
+      "atualizadoEm": "2026-12-12T03:01:20.313Z"
     },
     "capes": {
       "ok": true,
       "quantidade": 3,
-      "atualizadoEm": "2026-12-11T03:02:07.658Z"
+      "atualizadoEm": "2026-12-12T03:01:20.313Z"
     }
   },
   "editais": [
@@ -362,7 +362,7 @@
       "descricao": "A chamada tem por objetivo selecionar projetos de P,D&I apresentados por ICTs públicas e privadas para desenvolvimento de soluções tecnológicas voltadas à agricultura familiar brasileira, obrigatoriamente em parceria com cooperativas da agricultura familiar. Orçamento total R$ 100 milhões em recursos não reembolsáveis do FNDCT/CT-Agro. Pelo menos 30% dos recursos deverão ser destinados às regiões Norte, Nordeste e Centro-Oeste, desde que existam projetos meritórios. Linhas Temáticas 1- Comercialização, acesso a mercados e logística cooperativa. 2 - Desenvolvimento de cadeias produtivas e…",
       "inscricaoInicio": "2026-09-22T00:00:00.000Z",
       "inscricaoFim": "2026-12-11T23:59:59.000-03:00",
-      "situacao": "aberto",
+      "situacao": "encerrado",
       "areas": [
         "agro",
         "tecnologia",
@@ -383,7 +383,7 @@
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
       "inscricaoInicio": "2026-08-19T00:00:00.000-03:00",
       "inscricaoFim": "2026-12-11T23:59:59.000-03:00",
-      "situacao": "aberto",
+      "situacao": "encerrado",
       "areas": [
         "educacao"
       ],
