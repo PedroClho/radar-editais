@@ -1,25 +1,25 @@
 {
-  "atualizadoEm": "2026-12-12T03:01:20.313Z",
+  "atualizadoEm": "2026-12-13T01:48:01.013Z",
   "fontes": {
     "finep": {
       "ok": true,
       "quantidade": 24,
-      "atualizadoEm": "2026-12-12T03:01:20.313Z"
+      "atualizadoEm": "2026-12-13T01:48:01.013Z"
     },
     "cnpq": {
       "ok": true,
       "quantidade": 11,
-      "atualizadoEm": "2026-12-12T03:01:20.313Z"
+      "atualizadoEm": "2026-12-13T01:48:01.013Z"
     },
     "fapeg": {
       "ok": true,
       "quantidade": 1,
-      "atualizadoEm": "2026-12-12T03:01:20.313Z"
+      "atualizadoEm": "2026-12-13T01:48:01.013Z"
     },
     "capes": {
       "ok": true,
       "quantidade": 3,
-      "atualizadoEm": "2026-12-12T03:01:20.313Z"
+      "atualizadoEm": "2026-12-13T01:48:01.013Z"
     }
   },
   "editais": [
