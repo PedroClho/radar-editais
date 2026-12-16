@@ -1,28 +1,43 @@
 {
-  "atualizadoEm": "2026-12-15T07:19:08.535Z",
+  "atualizadoEm": "2026-12-16T04:39:16.510Z",
   "fontes": {
     "finep": {
       "ok": true,
       "quantidade": 24,
-      "atualizadoEm": "2026-12-15T07:19:08.535Z"
+      "atualizadoEm": "2026-12-16T04:39:16.510Z"
     },
     "cnpq": {
       "ok": true,
-      "quantidade": 11,
-      "atualizadoEm": "2026-12-15T07:19:08.535Z"
+      "quantidade": 12,
+      "atualizadoEm": "2026-12-16T04:39:16.510Z"
     },
     "fapeg": {
       "ok": true,
       "quantidade": 1,
-      "atualizadoEm": "2026-12-15T07:19:08.535Z"
+      "atualizadoEm": "2026-12-16T04:39:16.510Z"
     },
     "capes": {
       "ok": true,
       "quantidade": 3,
-      "atualizadoEm": "2026-12-15T07:19:08.535Z"
+      "atualizadoEm": "2026-12-16T04:39:16.510Z"
     }
   },
   "editais": [
+    {
+      "id": "cnpq-ade6cdddc62c",
+      "fonte": "cnpq",
+      "titulo": "Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário",
+      "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+      "inscricaoInicio": "2026-12-15T00:00:00.000-03:00",
+      "inscricaoFim": "2026-03-31T23:59:59.000-03:00",
+      "situacao": "encerrado",
+      "areas": [
+        "tecnologia"
+      ],
+      "ia": false,
+      "coletadoEm": "2026-12-16T04:39:17.314Z",
+      "descricao": "O CNPq torna pública a Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário, que tem por objeto apoiar projetos de pesquisa que visem contribuir significativamente para o desenvolvimento científico e tecnológico e a inovação do país, nas seguintes áreas: estudos para prevenção e enfrentamento à desinformação, focados no mapeamento empírico, diagnóstico normativo, regulação e responsabilidade social do mercado publicitário, do marketing digital e das plataformas digitais."
+    },
     {
       "id": "finep-316822cfc69e",
       "fonte": "finep",
