@@ -1,15 +1,15 @@
 {
-  "atualizadoEm": "2026-12-18T16:03:28.595Z",
+  "atualizadoEm": "2026-12-19T15:21:42.891Z",
   "fontes": {
     "finep": {
       "ok": true,
-      "quantidade": 24,
-      "atualizadoEm": "2026-12-18T16:03:28.595Z"
+      "quantidade": 25,
+      "atualizadoEm": "2026-12-19T15:21:42.891Z"
     },
     "cnpq": {
       "ok": true,
       "quantidade": 12,
-      "atualizadoEm": "2026-12-18T16:03:28.595Z"
+      "atualizadoEm": "2026-12-19T15:21:42.891Z"
     },
     "fapeg": {
       "ok": false,
@@ -20,7 +20,7 @@
     "capes": {
       "ok": true,
       "quantidade": 3,
-      "atualizadoEm": "2026-12-18T16:03:28.595Z"
+      "atualizadoEm": "2026-12-19T15:21:42.891Z"
     }
   },
   "editais": [
@@ -585,6 +585,21 @@
       "ia": false,
       "coletadoEm": "2026-11-11T17:42:08.837Z",
       "descricao": "A presente chamada objetiva selecionar candidatos para desenvolver parte de suas pesquisas doutorais ou projeto de pós-doutorado na Suécia em áreas definidas consensualmente entre o CNPq, o CISB e a SAAB AB."
+    },
+    {
+      "id": "finep-0d4d95774d15",
+      "fonte": "finep",
+      "titulo": "– Tecnologias para Cooperativas de Reciclagem",
+      "url": "https://www.finep.gov.br/e/chamada-publica/222684/1336861",
+      "descricao": "SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação Mais Inovação Brasil – Tecnologias para Cooperativas de Reciclagem Esta Seleção Pública objetiva conceder recursos de subvenção econômica para o desenvolvimento de produtos, processos e/ou serviços inovadores dentro do escopo das linhas temáticas apresentadas no item 2 Os recursos de subvenção econômica deverão ser aplicados em projetos de risco tecnológico cujas atividades estejam compreendidas entre os níveis de maturidade tecnológica (TRL) 3 ao 8, conforme conceito apresentado no Anexo 1 deste Edital, durante o prazo de…",
+      "inscricaoInicio": "2026-12-18T00:00:00.000Z",
+      "inscricaoFim": "2027-03-25T23:59:59.000-03:00",
+      "situacao": "aberto",
+      "areas": [
+        "sustentabilidade"
+      ],
+      "ia": false,
+      "coletadoEm": "2026-12-19T15:21:43.097Z"
     },
     {
       "id": "cnpq-4736ed7da0ed",
