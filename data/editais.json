@@ -1,15 +1,15 @@
 {
-  "atualizadoEm": "2026-12-20T15:33:00.425Z",
+  "atualizadoEm": "2026-12-21T19:40:28.405Z",
   "fontes": {
     "finep": {
       "ok": true,
       "quantidade": 25,
-      "atualizadoEm": "2026-12-20T15:33:00.425Z"
+      "atualizadoEm": "2026-12-21T19:40:28.405Z"
     },
     "cnpq": {
       "ok": true,
-      "quantidade": 12,
-      "atualizadoEm": "2026-12-20T15:33:00.425Z"
+      "quantidade": 13,
+      "atualizadoEm": "2026-12-21T19:40:28.405Z"
     },
     "fapeg": {
       "ok": false,
@@ -20,7 +20,7 @@
     "capes": {
       "ok": true,
       "quantidade": 3,
-      "atualizadoEm": "2026-12-20T15:33:00.425Z"
+      "atualizadoEm": "2026-12-21T19:40:28.405Z"
     }
   },
   "editais": [
@@ -523,6 +523,21 @@
       "descricao": "O CNPq torna pública a Chamada CNPq/MIR Nº 22/2026 - Ciência e Tecnologia para Fortalecimento do Sistema Nacional de Promoção da Igualdade Racial, que tem por objeto apoiar projetos que visem contribuir significativamente para o desenvolvimento científico e tecnológico do País por meio de estudos e pesquisas que contribuam para o fortalecimento do Sistema Nacional de Promoção da Igualdade Racial – Sinapir."
     },
     {
+      "id": "cnpq-879457b31c53",
+      "fonte": "cnpq",
+      "titulo": "Chamada Pública MCTI/CNPq/ICISTE N° 40/2026",
+      "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/chamada-publica-cnpq-N-40-2026",
+      "inscricaoInicio": "2026-12-21T00:00:00.000-03:00",
+      "inscricaoFim": "2027-02-15T23:59:59.000-03:00",
+      "situacao": "aberto",
+      "areas": [
+        "sustentabilidade"
+      ],
+      "ia": false,
+      "coletadoEm": "2026-12-21T19:40:28.997Z",
+      "descricao": "Apoiar até 3 (três) projetos conjuntos de pesquisa entre grupos brasileiros e russos, que visem contribuir para o desenvolvimento científico, tecnológico e a inovação dos dois países, nas seguintes áreas prioritárias: a) Fotônica; b) Tecnologias Quânticas; c) Pesquisa Climática e Biodiversidade."
+    },
+    {
       "id": "cnpq-1d5c73fed387",
       "fonte": "cnpq",
       "titulo": "Chamada CNPq/MIR Nº 23/2026  - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras",
@@ -589,9 +604,9 @@
     {
       "id": "finep-0d4d95774d15",
       "fonte": "finep",
-      "titulo": "– Tecnologias para Cooperativas de Reciclagem",
+      "titulo": "Finep Mais Inovação Brasil – Tecnologias para Cooperativas de Reciclagem",
       "url": "https://www.finep.gov.br/e/chamada-publica/222684/1336861",
-      "descricao": "SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação Mais Inovação Brasil – Tecnologias para Cooperativas de Reciclagem Esta Seleção Pública objetiva conceder recursos de subvenção econômica para o desenvolvimento de produtos, processos e/ou serviços inovadores dentro do escopo das linhas temáticas apresentadas no item 2 Os recursos de subvenção econômica deverão ser aplicados em projetos de risco tecnológico cujas atividades estejam compreendidas entre os níveis de maturidade tecnológica (TRL) 3 ao 8, conforme conceito apresentado no Anexo 1 deste Edital, durante o prazo de…",
+      "descricao": "SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação Mais Inovação Brasil – Tecnologias para Cooperativas de Reciclagem Objetivo: apoiar projetos de inovação voltados para o desenvolvimento de soluções tecnológicas que aumentem a produtividade e a competitividade das cooperativas e associações de catadoras e catadores de material reutilizável ou reciclável, promovam condições mais equitativas de atuação no mercado e valorizem o trabalho de seus cooperados ou associados. Público-alvo: Empresas necessariamente em parceria com cooperativas Contato do edital: cp_reciclagem@finep.gov.br",
       "inscricaoInicio": "2026-12-18T00:00:00.000Z",
       "inscricaoFim": "2027-03-25T23:59:59.000-03:00",
       "situacao": "aberto",
@@ -599,7 +614,11 @@
         "sustentabilidade"
       ],
       "ia": false,
-      "coletadoEm": "2026-12-19T15:21:43.097Z"
+      "coletadoEm": "2026-12-19T15:21:43.097Z",
+      "publicoAlvo": [
+        "cooperativas",
+        "empresas"
+      ]
     },
     {
       "id": "cnpq-4736ed7da0ed",
