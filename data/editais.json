@@ -1,15 +1,15 @@
 {
-  "atualizadoEm": "2026-12-21T19:40:28.405Z",
+  "atualizadoEm": "2026-12-22T17:23:32.210Z",
   "fontes": {
     "finep": {
       "ok": true,
       "quantidade": 25,
-      "atualizadoEm": "2026-12-21T19:40:28.405Z"
+      "atualizadoEm": "2026-12-22T17:23:32.210Z"
     },
     "cnpq": {
       "ok": true,
-      "quantidade": 13,
-      "atualizadoEm": "2026-12-21T19:40:28.405Z"
+      "quantidade": 12,
+      "atualizadoEm": "2026-12-22T17:23:32.210Z"
     },
     "fapeg": {
       "ok": false,
@@ -19,8 +19,8 @@
     },
     "capes": {
       "ok": true,
-      "quantidade": 3,
-      "atualizadoEm": "2026-12-21T19:40:28.405Z"
+      "quantidade": 4,
+      "atualizadoEm": "2026-12-22T17:23:32.210Z"
     }
   },
   "editais": [
@@ -356,21 +356,6 @@
       "fluxoContinuo": true
     },
     {
-      "id": "cnpq-cbe5cd013165",
-      "fonte": "cnpq",
-      "titulo": "Chamada CNPq Nº 34/2026 - Auxílio à Promoção de Eventos Científicos, Tecnológicos e/ou de Inovação - ARC",
-      "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
-      "inscricaoInicio": "2026-10-14T00:00:00.000-03:00",
-      "inscricaoFim": "2026-12-04T23:59:59.000-03:00",
-      "situacao": "encerrado",
-      "areas": [
-        "geral"
-      ],
-      "ia": false,
-      "coletadoEm": "2026-10-14T14:52:29.220Z",
-      "descricao": "O CNPq torna pública a Chamada CNPq nº 34/2026, que tem por objeto apoiar a realização no Brasil de eventos de grande porte, de abrangência mundial, internacional ou nacional, relacionados a ciência, tecnologia e inovação, tais como encontros, congressos e outros similares que visem contribuir significativamente para o desenvolvimento científico e tecnológico e a inovação do País."
-    },
-    {
       "id": "finep-01a595645b7f",
       "fonte": "finep",
       "titulo": "COOPERAMAIS Tecnologia - ICT",
@@ -690,6 +675,18 @@
       ],
       "ia": false,
       "coletadoEm": "2026-12-08T21:44:48.192Z"
+    },
+    {
+      "id": "capes-83083509eb20",
+      "fonte": "capes",
+      "titulo": "Edital 32/2026 - Seleção de Propostas de Novação no Âmbito da Política de Novação",
+      "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950948_sei___edital_32_23038-008761_2026_25.pdf/@@display-file/file",
+      "situacao": "indefinido",
+      "areas": [
+        "geral"
+      ],
+      "ia": false,
+      "coletadoEm": "2026-12-22T17:23:33.698Z"
     },
     {
       "id": "finep-2f437fa6bca1",
