@@ -1,15 +1,15 @@
 {
-  "atualizadoEm": "2026-12-23T17:00:32.458Z",
+  "atualizadoEm": "2026-12-24T17:00:41.154Z",
   "fontes": {
     "finep": {
       "ok": true,
       "quantidade": 25,
-      "atualizadoEm": "2026-12-23T17:00:32.458Z"
+      "atualizadoEm": "2026-12-24T17:00:41.154Z"
     },
     "cnpq": {
       "ok": true,
       "quantidade": 12,
-      "atualizadoEm": "2026-12-23T17:00:32.458Z"
+      "atualizadoEm": "2026-12-24T17:00:41.154Z"
     },
     "fapeg": {
       "ok": false,
@@ -20,25 +20,10 @@
     "capes": {
       "ok": true,
       "quantidade": 4,
-      "atualizadoEm": "2026-12-23T17:00:32.458Z"
+      "atualizadoEm": "2026-12-24T17:00:41.154Z"
     }
   },
   "editais": [
-    {
-      "id": "cnpq-ade6cdddc62c",
-      "fonte": "cnpq",
-      "titulo": "Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário",
-      "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
-      "inscricaoInicio": "2026-12-15T00:00:00.000-03:00",
-      "inscricaoFim": "2026-03-31T23:59:59.000-03:00",
-      "situacao": "encerrado",
-      "areas": [
-        "tecnologia"
-      ],
-      "ia": false,
-      "coletadoEm": "2026-12-16T04:39:17.314Z",
-      "descricao": "O CNPq torna pública a Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário, que tem por objeto apoiar projetos de pesquisa que visem contribuir significativamente para o desenvolvimento científico e tecnológico e a inovação do país, nas seguintes áreas: estudos para prevenção e enfrentamento à desinformação, focados no mapeamento empírico, diagnóstico normativo, regulação e responsabilidade social do mercado publicitário, do marketing digital e das plataformas digitais."
-    },
     {
       "id": "finep-316822cfc69e",
       "fonte": "finep",
@@ -448,21 +433,6 @@
       "descricao": "O Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), em parceria institucional com o Centro de Pesquisas, Desenvolvimento e Inovação Leopoldo Américo Miguez de Mello (Cenpes) e com financiamento da Petrobras, convida Instituição Científica, Tecnológica e de Inovação (ICT) e/ou Instituição de Ensino Superior (IES) a apresentarem propostas para a implementação do Projeto InspirAÇÃO com o objetivo de ampliar a participação de jovens mulheres negras em setores estratégicos da indústria de energia para o desenvolvimento econômico."
     },
     {
-      "id": "cnpq-ed0402319954",
-      "fonte": "cnpq",
-      "titulo": "Chamada CNPq/MCTI/FNDCT - CT-HIDRO Nº 27/2026 – Vulnerabilidades em Eventos Climáticos Extremos",
-      "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
-      "inscricaoInicio": "2026-12-04T00:00:00.000-03:00",
-      "inscricaoFim": "2027-02-01T23:59:59.000-03:00",
-      "situacao": "aberto",
-      "areas": [
-        "sustentabilidade"
-      ],
-      "ia": false,
-      "coletadoEm": "2026-12-04T18:43:10.767Z",
-      "descricao": "O CNPq torna pública a Chamada CNPq nº 27/2026, que tem por objeto apoiar projetos de Pesquisa, Desenvolvimento e Inovação (PD&I) voltados à identificação, caracterização e dimensionamento de vulnerabilidades locais que ampliam os riscos associados a eventos extremos de tempo e clima, e que visem o desenvolvimento de soluções tecnológicas que aumentem a capacidade de redução de tais vulnerabilidades em infraestruturas críticas, sistemas produtivos, ecossistemas e comunidades face a desastres climáticos, promovendo a integração entre a ciência e as políticas públicas municipais. A iniciativa…"
-    },
-    {
       "id": "cnpq-c0f703f83a6c",
       "fonte": "cnpq",
       "titulo": "Chamada Pública CNPq/Embrapii nº 39/2026 - Programa de Mestrado e Doutorado para Inovação (MAI/DAI) CNPq/Embrapii",
@@ -553,6 +523,21 @@
       "descricao": "O Conselho Nacional de Desenvolvimento Cienơfico e Tecnológico (CNPq) torna pública a presente Chamada, que tem o objetivo de apoiar projetos de pesquisa que visem contribuir para o desenvolvimento cienơfico e tecnológico e para a inovação no País nas temáticas relacionadas à proteção, à prevenção e ao enfrentamento ao feminicídio e às violências de gênero contra as mulheres em toda a sua diversidade."
     },
     {
+      "id": "cnpq-ed0402319954",
+      "fonte": "cnpq",
+      "titulo": "Chamada CNPq/MCTI/FNDCT - CT-HIDRO Nº 27/2026 – Vulnerabilidades em Eventos Climáticos Extremos",
+      "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+      "inscricaoInicio": "2026-12-04T00:00:00.000-03:00",
+      "inscricaoFim": "2027-03-03T23:59:59.000-03:00",
+      "situacao": "aberto",
+      "areas": [
+        "sustentabilidade"
+      ],
+      "ia": false,
+      "coletadoEm": "2026-12-04T18:43:10.767Z",
+      "descricao": "O CNPq torna pública a Chamada CNPq nº 27/2026, que tem por objeto apoiar projetos de Pesquisa, Desenvolvimento e Inovação (PD&I) voltados à identificação, caracterização e dimensionamento de vulnerabilidades locais que ampliam os riscos associados a eventos extremos de tempo e clima, e que visem o desenvolvimento de soluções tecnológicas que aumentem a capacidade de redução de tais vulnerabilidades em infraestruturas críticas, sistemas produtivos, ecossistemas e comunidades face a desastres climáticos, promovendo a integração entre a ciência e as políticas públicas municipais. A iniciativa…"
+    },
+    {
       "id": "finep-af77d7920cbc",
       "fonte": "finep",
       "titulo": "Pesquisa Não Clínica e Clínica Estratégica para o SUS",
@@ -591,7 +576,7 @@
       "fonte": "finep",
       "titulo": "Finep Mais Inovação Brasil – Tecnologias para Cooperativas de Reciclagem",
       "url": "https://www.finep.gov.br/e/chamada-publica/222684/1336861",
-      "descricao": "SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação Mais Inovação Brasil – Tecnologias para Cooperativas de Reciclagem Objetivo: apoiar projetos de inovação voltados para o desenvolvimento de soluções tecnológicas que aumentem a produtividade e a competitividade das cooperativas e associações de catadoras e catadores de material reutilizável ou reciclável, promovam condições mais equitativas de atuação no mercado e valorizem o trabalho de seus cooperados ou associados. Público-alvo: Empresas necessariamente em parceria com cooperativas Contato do edital: cp_reciclagem@finep.gov.br",
+      "descricao": "SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação Mais Inovação Brasil – Tecnologias para Cooperativas de Reciclagem Objetivo: apoiar projetos de inovação voltados para o desenvolvimento de soluções tecnológicas que aumentem a produtividade e a competitividade das cooperativas e associações de catadoras e catadores de material reutilizável ou reciclável, promovam condições mais equitativas de atuação no mercado e valorizem o trabalho de seus cooperados ou associados. Público-alvo: Empresas necessariamente em parceria com cooperativas Contato do edital: cp_reciclagem@finep.gov.br…",
       "inscricaoInicio": "2026-12-18T00:00:00.000Z",
       "inscricaoFim": "2027-03-25T23:59:59.000-03:00",
       "situacao": "aberto",
@@ -604,6 +589,21 @@
         "cooperativas",
         "empresas"
       ]
+    },
+    {
+      "id": "cnpq-ade6cdddc62c",
+      "fonte": "cnpq",
+      "titulo": "Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário",
+      "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+      "inscricaoInicio": "2026-12-15T00:00:00.000-03:00",
+      "inscricaoFim": "2027-03-31T23:59:59.000-03:00",
+      "situacao": "aberto",
+      "areas": [
+        "tecnologia"
+      ],
+      "ia": false,
+      "coletadoEm": "2026-12-16T04:39:17.314Z",
+      "descricao": "O CNPq torna pública a Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário, que tem por objeto apoiar projetos de pesquisa que visem contribuir significativamente para o desenvolvimento científico e tecnológico e a inovação do país, nas seguintes áreas: estudos para prevenção e enfrentamento à desinformação, focados no mapeamento empírico, diagnóstico normativo, regulação e responsabilidade social do mercado publicitário, do marketing digital e das plataformas digitais."
     },
     {
       "id": "cnpq-4736ed7da0ed",
